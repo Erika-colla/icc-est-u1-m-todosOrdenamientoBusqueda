@@ -1,5 +1,11 @@
+import controllers.Controller;
+import views.View;
+
 public class App {
     public static void main(String[] args) throws Exception {
-        System.out.println("Hello, World!");
+        View view = new View();
+        Controller controller = new Controller(view);
+        controller.start();
+
     }
 }
